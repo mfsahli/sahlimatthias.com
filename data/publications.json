@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25",
+  "generated": "2026-11-26",
   "source": "google_scholar (mirror) + manual pipeline info",
   "tags": {
     "ip": [
@@ -25,7 +25,7 @@
   },
   "metrics": {
     "publications": 22,
-    "citations": 77,
+    "citations": 78,
     "hIndex": 4,
     "venues": 6,
     "citationsByYear": [
@@ -51,7 +51,7 @@
       },
       {
         "year": 2026,
-        "citations": 31
+        "citations": 32
       }
     ],
     "sourceLabel": "Google Scholar",
@@ -106,7 +106,7 @@
         "sus",
         "dig"
       ],
-      "citations": 1,
+      "citations": 2,
       "finding": "Combines lifecycle assessments with economic analysis to evaluate the net greenhouse-gas effect of the shift from print to digital books.",
       "links": [
         {
@@ -243,7 +243,7 @@
       "finding": "21,000+ exhibition records linked to 33,000 auction transactions to examine how museum visibility — and gender representation — translates into market outcomes.",
       "links": [],
       "manual": true,
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:4JMBOYKVnBMC"
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:RHpTSmoSYBkC"
     },
     {
       "id": "elvis-ghost",
@@ -283,7 +283,8 @@
       "citations": 0,
       "finding": "Life Cycle Sustainability Assessment of the British Library, the Dutch National Library and the Swiss National Library.",
       "links": [],
-      "manual": true
+      "manual": true,
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:blknAaTinKkC"
     },
     {
       "id": "open-by-design",
