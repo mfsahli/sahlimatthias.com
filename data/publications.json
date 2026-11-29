@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "source": "google_scholar (mirror) + manual pipeline info",
   "tags": {
     "ip": [
@@ -25,7 +25,7 @@
   },
   "metrics": {
     "publications": 22,
-    "citations": 78,
+    "citations": 80,
     "hIndex": 4,
     "venues": 6,
     "citationsByYear": [
@@ -43,7 +43,7 @@
       },
       {
         "year": 2024,
-        "citations": 18
+        "citations": 19
       },
       {
         "year": 2025,
@@ -51,7 +51,7 @@
       },
       {
         "year": 2026,
-        "citations": 32
+        "citations": 33
       }
     ],
     "sourceLabel": "Google Scholar",
@@ -197,7 +197,7 @@
         "ip",
         "art"
       ],
-      "citations": 21,
+      "citations": 22,
       "finding": "The Cariou v. Prince decision triggered a temporary decline in global auctions of Appropriation Art — court rulings ripple through art markets.",
       "links": [
         {
@@ -243,7 +243,7 @@
       "finding": "21,000+ exhibition records linked to 33,000 auction transactions to examine how museum visibility — and gender representation — translates into market outcomes.",
       "links": [],
       "manual": true,
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:RHpTSmoSYBkC"
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:4JMBOYKVnBMC"
     },
     {
       "id": "elvis-ghost",
