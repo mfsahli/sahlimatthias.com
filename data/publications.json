@@ -24,7 +24,7 @@
     ]
   },
   "metrics": {
-    "publications": 18,
+    "publications": 17,
     "citations": 80,
     "hIndex": 4,
     "venues": 6,
@@ -483,7 +483,8 @@
       "citations": 0,
       "links": [],
       "manual": false,
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:JV2RwH3_ST0C"
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:JV2RwH3_ST0C",
+      "hidden": true
     },
     {
       "id": "additional-considerations-for-designing",
