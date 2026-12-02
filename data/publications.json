@@ -24,7 +24,7 @@
     ]
   },
   "metrics": {
-    "publications": 20,
+    "publications": 19,
     "citations": 80,
     "hIndex": 4,
     "venues": 6,
@@ -376,7 +376,8 @@
       "citations": 0,
       "links": [],
       "manual": false,
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:8k81kl-MbHgC"
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:8k81kl-MbHgC",
+      "hidden": true
     },
     {
       "id": "risky-trade-appropriation-art-copyright",
