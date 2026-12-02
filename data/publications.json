@@ -24,7 +24,7 @@
     ]
   },
   "metrics": {
-    "publications": 22,
+    "publications": 21,
     "citations": 80,
     "hIndex": 4,
     "venues": 6,
@@ -415,7 +415,8 @@
       "citations": 0,
       "links": [],
       "manual": false,
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:Y0pCki6q_DkC"
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ui-NYv8AAAAJ&citation_for_view=ui-NYv8AAAAJ:Y0pCki6q_DkC",
+      "hidden": true
     },
     {
       "id": "in-this-section",
